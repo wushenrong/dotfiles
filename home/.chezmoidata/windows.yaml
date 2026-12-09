@@ -6,41 +6,28 @@ windows:
   packages:
     user:
       - ajeetdsouza.zoxide
-      - ar51an.iPerf3
-      - BiomeJS.Biome
       - BurntSushi.ripgrep.MSVC
-      - Casey.Just
-      - Ccache.Ccache
       - charmbracelet.glow
       - dandavison.delta
-      - dbrgn.tealdeer
       - dundee.gdu
       - eza-community.eza
       - Fastfetch-cli.Fastfetch
       - Git.Git
       - Golang.Go
       - hpjansson.Chafa
-      - Insecure.Nmap
-      - ISC.bind
       - JanDeDobbeleer.OhMyPosh
       - jftuga.less
       - JohnMacFarlane.Pandoc
       - jqlang.jq
       - junegunn.fzf
-      - LLVM.LLVM
-      - koalaman.shellcheck
       - M2Team.NanaZip
       - marlocarlo.psnet
       - marlocarlo.pstop
       - MediaArea.MediaInfo
       - Meta.Zstandard
-      - Microsoft.OpenSSH.Preview
       - MikeFarah.yq
       - muesli.duf
-      - mvdan.shfmt
       - Qalculate.Qalculate
-      - Rustlang.Rustup
-      - schollz.croc
       - sharkdp.bat
       - sharkdp.fd
       - sharkdp.hexyl
@@ -52,6 +39,25 @@ windows:
       - XAMPPRocky.tokei
       - yt-dlp.yt-dlp
 
+    net:
+      - schollz.croc
+      - ar51an.iPerf3
+      - Insecure.Nmap
+      - ISC.bind
+      - Microsoft.OpenSSH.Preview
+
+    dev:
+      - astral-sh.uv
+      - astral-sh.ruff
+      - BiomeJS.Biome
+      - Casey.Just
+      - koalaman.shellcheck
+      - mvdan.shfmt
+      - nao1215.gup
+      - Rustlang.Rustup
+      - LLVM.LLVM
+
     machine:
+      - Ccache.Ccache
       - cURL.cURL
       - Microsoft.Edit

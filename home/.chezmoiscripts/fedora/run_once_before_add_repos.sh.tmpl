@@ -1,4 +1,4 @@
-{{ if (and (eq .chezmoi.os "linux") (eq .chezmoi.osRelease.id "fedora")) -}}
+{{ if (and (eq .chezmoi.hostname "feli") (and (eq .chezmoi.os "linux") (eq .chezmoi.osRelease.id "fedora"))) -}}
 #!/usr/bin/env bash
 # SPDX-FileCopyrightText: 2026 Samuel Wu
 #
@@ -12,9 +12,10 @@ sudo dnf install \
 sudo dnf config-manager setopt fedora-cisco-openh264.enabled=1
 
 # Add Terra
-sudo dnf install --nogpgcheck \
+sudo dnf install \
+  --nogpgcheck \
   --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' \
-  terra-release terra-gpg-keys
+  terra-release
 
 # Update packages
 sudo dnf upgrade -y

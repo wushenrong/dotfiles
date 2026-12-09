@@ -1,0 +1,12 @@
+{{ if (and (eq .chezmoi.os "linux") (eq .chezmoi.osRelease.id "fedora")) -}}
+#!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 Samuel Wu
+#
+# SPDX-License-Identifier: 0BSD
+
+# Install uv and topgrade
+sudo dnf install uv topgrade
+
+# Install mpm
+uv tool install mpm
+{{ end -}}

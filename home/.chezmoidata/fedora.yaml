@@ -3,92 +3,95 @@
 # SPDX-License-Identifier: 0BSD
 
 fedora:
-  core_packages:
-    - bat
-    - bear
-    - bfs
-    - bind-utils
-    - bsdtar
-    - btop
-    - ccache
-    - chafa
-    - clang
-    - clang-tools-extra
-    - cmake
-    # - croc
-    - curl
-    - difftastic
-    - dracut-config-rescue
-    - duf
-    - elinks
-    - eza
-    - fastfetch
-    - fd-find
-    - fzf
-    - gdu
-    - git-delta
-    - glow
-    - golang
-    - groff
-    - hexyl
-    - htop
-    - hunspell-en
-    - hyfetch
-    - hyperfine
-    - iperf3
-    - jq
-    - just
-    - less
-    - lld
-    - lldb
-    - llvm
-    - lynis
-    - mediainfo
-    - msedit
-    - nano
-    - ncurses-term
-    - nmap
-    - nmap-ncat
-    - openssh
-    - pandoc-cli
-    - pandoc-pdf
-    - qalculate
-    - remove-retired-packages
-    - ripgrep
-    - rpmconf
-    - rustup
-    - shellcheck
-    # - shfmt
-    - symlinks
-    # - tealdeer
-    - tmux
-    - tokei
-    - topgrade
-    - uv
-    - valgrind
-    - vcpkg
-    - wget
-    - yq
-    - zoxide
-    - zsh
+  packages:
+    cli:
+      - bat
+      - bfs
+      - bsdtar
+      - btop
+      - chafa
+      - difftastic
+      - dracut-config-rescue
+      - duf
+      - eza
+      - fastfetch
+      - fd-find
+      - fzf
+      - gdu
+      - git-delta
+      - glow
+      - groff
+      - hexyl
+      - htop
+      - hunspell-en
+      - hyfetch
+      - hyperfine
+      - jq
+      - lynis
+      - mediainfo
+      - ncurses-term
+      - pandoc-cli
+      - pandoc-pdf
+      - qalculate
+      - remove-retired-packages
+      - ripgrep
+      - rpmconf
+      - symlinks
+      - tokei
+      - topgrade
+      - yq
+      - zoxide
+      - zsh
 
-  desktop_packages:
-    - arc-theme
-    - cascadia-fonts-all
-    - cliphist
-    - dnfdragora-gui
-    - ffmpeg
-    - glx-utils
-    - inxi
-    - lame
-    - libva-utils
-    - mpv
-    - papirus-icon-theme
-    - powertop
-    - qalculate-gtk
-    - rofi
-    - tuned-utils
-    - vulkan-tools
-    - wev
-    - wl-clipboard
-    - yt-dlp
+    desktop_group:
+      - multimedia
+
+    desktop:
+      - arc-theme
+      - cascadia-fonts-all
+      - cliphist
+      - dnfdragora-gui
+      - ffmpeg
+      - glx-utils
+      - inxi
+      - lame
+      - libva-utils
+      - mpv
+      - papirus-icon-theme
+      - powertop
+      - qalculate-gtk
+      - tuned-utils
+      - vulkan-tools
+      - wev
+      - wl-clipboard
+      - yt-dlp
+
+    net:
+      # - croc
+      - bind-utils
+      - iperf3
+      - nmap
+      - nmap-ncat
+
+    dev_group:
+      - c-development
+      - development-tools
+
+    dev:
+      - bear
+      - ccache
+      - clang
+      - clang-tools-extra
+      - cmake
+      - golang
+      - just
+      - lld
+      - lldb
+      - llvm
+      - ruff
+      - rustup
+      - shellcheck
+      # - shfmt
+      - uv
+      - valgrind
+      - vcpkg

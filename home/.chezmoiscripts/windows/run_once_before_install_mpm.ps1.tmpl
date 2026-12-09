@@ -1,0 +1,11 @@
+{{ if (eq .chezmoi.os "windows") -}}
+# SPDX-FileCopyrightText: 2026 Samuel Wu
+#
+# SPDX-License-Identifier: 0BSD
+
+# Install uv and topgrade
+winget install --exact astral-sh.uv topgrade-rs.topgrade
+
+# Install mpm
+uv tool install mpm
+{{ end -}}
