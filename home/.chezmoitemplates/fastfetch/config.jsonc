@@ -4,10 +4,14 @@
  * SPDX-License-Identifier: 0BSD
  */
 {
-  "$schema": "https://raw.githubusercontent.com/fastfetch-cli/fastfetch/master/doc/json_schema.json",
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
   "display": {
     "color": {
       "separator": "#FDEC52"
+    },
+    "duration": {
+      "abbreviation": true,
+      "spaceBeforeUnit": "never"
     },
     "key": {
       "width": 15
