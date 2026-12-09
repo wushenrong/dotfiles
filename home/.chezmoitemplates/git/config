@@ -159,7 +159,6 @@
   a = add
   aa = a -A
   ai = a -i
-  ap = a -p
   au = a -u
 
   b = branch
@@ -212,7 +211,6 @@
   i = init
 
   l = log --graph
-  lp = l -p
 
   m = merge
   ma = m --abort
@@ -225,10 +223,8 @@
   plr = pl --recurse-submodules
 
   r = restore
-  rp = r -p
 
   rs = r -S
-  rsp = rs -p
   rsw = rs -W
 
   rb = rebase
@@ -257,7 +253,6 @@
   stp = st pop
 
   sta = st -a
-  stp = st -p
   sts = st -S
   stu = st -u
 
